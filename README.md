@@ -45,5 +45,11 @@ Exercícios e anotações de estudos
    3. Contudo, entendi que como uma Classe não pode herdar de mais de uma classe, o uso da Interface se faz necessário.
       Li mais um pouco e aprendi que numa interface todos os métodos são públicos, não sendo então necessário utilizar a palavra reservada public na declaração deles e que também é possível aplicar o polimorfismo com o uso de interfaces, similar ao que foi demonstrado com a utilização da herança em aulas anteriores.
 
+7\. **09/12 - Listas e Coleções**
+   1. Tive o primeiro contato com ArrayList.
+   2. Aprendi sobre declaração de variável usando o VAR
+   3. Fui introduzido ao assunto de Objects e toString
+
+
 ## IA
 
