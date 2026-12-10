@@ -8,8 +8,7 @@ import java.util.ArrayList;
 
 public class Principal {
     public static void main(String[] args) {
-        Filme meuFilme = new Filme();
-        meuFilme.setNome("O Poderoso Chefão");
+        Filme meuFilme = new Filme("O Poderoso Chefão");
         meuFilme.setAnoDeLancamento(1970);
         meuFilme.setDuracaoEmMinutos(180);
         System.out.println("Duração do filme: "+ meuFilme.getDuracaoEmMinutos());
@@ -31,8 +30,7 @@ public class Principal {
         lost.setMinutosPorEpisodios(50);
         System.out.println("Duração total da série: "+ lost.getDuracaoEmMinutos()+" minutos!");
 
-        Filme outroFilme = new Filme();
-        outroFilme.setNome("Avatar");
+        Filme outroFilme = new Filme("Avatar");
         outroFilme.setAnoDeLancamento(2023);
         outroFilme.setDuracaoEmMinutos(200);
 
@@ -53,8 +51,7 @@ public class Principal {
         filtro.filtra(episodio);
 
 
-        Filme filmeDoPaulo = new Filme();
-        filmeDoPaulo.setNome("Dogvilee");
+        Filme filmeDoPaulo = new Filme("Dogvilee");
         filmeDoPaulo.setAnoDeLancamento(2003);
         filmeDoPaulo.setDuracaoEmMinutos(200);
         filmeDoPaulo.avalia(10);
@@ -67,7 +64,5 @@ public class Principal {
         System.out.println("Primeiro Filme: " + listaDeFilmes.get(0).getNome());
         System.out.println(listaDeFilmes);
         System.out.println("toString do Filme: " + listaDeFilmes.get(0).toString());
-
-
     }
 }
